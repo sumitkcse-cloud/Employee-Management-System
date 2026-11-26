@@ -7,7 +7,6 @@ app.get('/', (req,res)=>{
         message: "Home Page Retrieved"
     })
 })
-
 app.listen(4001, ()=>{
     console.log(`Server is running at ${4001} port`)
 })
